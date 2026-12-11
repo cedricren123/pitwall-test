@@ -1,0 +1,12 @@
+export const config1 = true;
+export const config2 = true;
+export const config3 = true;
+export const config4 = true;
+export const config5 = true;
+export const config6 = true;
+export const config7 = true;
+export const config8 = true;
+export const config9 = true;
+export const config10 = true;
+export const config11 = true;
+export const config12 = true;

@@ -1,0 +1,12 @@
+export const app1 = true;
+export const app2 = true;
+export const app3 = true;
+export const app4 = true;
+export const app5 = true;
+export const app6 = true;
+export const app7 = true;
+export const app8 = true;
+export const app9 = true;
+export const app10 = true;
+export const app11 = true;
+export const app12 = true;
