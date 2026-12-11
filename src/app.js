@@ -1,6 +1,6 @@
-export const app1 = true;
-export const app2 = true;
-export const app3 = true;
+export const app0 = "rev 2";
+export const app1 = "rev 2";
+export const app2 = "rev 2";
 export const app4 = true;
 export const app5 = true;
 export const app6 = true;
