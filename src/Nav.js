@@ -1,3 +1,3 @@
 export function Nav() {
-  return '<nav><a href="/home">Home</a></nav>';
+  return '<nav><a href="/hom">Home</a></nav>';
 }
